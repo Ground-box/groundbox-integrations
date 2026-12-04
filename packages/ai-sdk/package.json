@@ -1,6 +1,6 @@
 {
   "name": "@groundbox/ai-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Groundbox sandboxes for the Vercel AI SDK: a Firecracker microVM Linux sandbox for your agent's tools and for harness agents like Claude Code and Codex.",
   "keywords": [
     "ai-sdk",
