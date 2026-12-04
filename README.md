@@ -8,7 +8,7 @@
 
 <p align="center">
   Give every agent its own Linux VM, inside the framework you already use.<br>
-  Groundbox sandboxes for OpenCode, Sandcastle, Mastra, Deep Agents, Pydantic AI,<br>
+  Groundbox sandboxes for the Vercel AI SDK, OpenCode, Sandcastle, Mastra, Deep Agents, Pydantic AI,<br>
   the OpenAI Agents SDK, smolagents, Inspect and Harbor.
 </p>
 
@@ -32,6 +32,7 @@ Each package plugs Groundbox into one framework's own sandbox or workspace inter
 
 | Framework | Package | Install |
 | --- | --- | --- |
+| [Vercel AI SDK](https://ai-sdk.dev) (tools and `HarnessAgent`) | [`@groundbox/ai-sdk`](packages/ai-sdk) | `npm install @groundbox/ai-sdk` |
 | [OpenCode](https://opencode.ai) | [`@groundbox/opencode`](packages/opencode) | add `"@groundbox/opencode"` to `plugin` in `opencode.json` |
 | [Sandcastle](https://github.com/mattpocock/sandcastle) | [`@groundbox/sandcastle`](packages/sandcastle) | `npm install @groundbox/sandcastle` |
 | [Mastra](https://mastra.ai) | [`@groundbox/mastra`](packages/mastra) | `npm install @groundbox/mastra` |
