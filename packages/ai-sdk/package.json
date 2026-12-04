@@ -1,0 +1,75 @@
+{
+  "name": "@groundbox/ai-sdk",
+  "version": "0.1.1",
+  "description": "Groundbox sandboxes for the Vercel AI SDK: a Firecracker microVM Linux sandbox for your agent's tools and for harness agents like Claude Code and Codex.",
+  "keywords": [
+    "ai-sdk",
+    "vercel-ai-sdk",
+    "sandbox",
+    "harness",
+    "groundbox",
+    "agents",
+    "microvm"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/Ground-box/groundbox-integrations/tree/main/packages/ai-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ground-box/groundbox-integrations.git",
+    "directory": "packages/ai-sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/Ground-box/groundbox-integrations/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run test/unit",
+    "test:live": "vitest run test/live",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@ai-sdk/harness": "^1.0.202",
+    "@ai-sdk/provider-utils": "^5.0.88",
+    "@groundbox/sdk": "^0.6.0"
+  },
+  "devDependencies": {
+    "@ai-sdk/harness-claude-code": "1.0.206",
+    "@types/node": "22.20.5",
+    "ai": "7.1.0",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12",
+    "ws": "8.21.0",
+    "zod": "4.1.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
