@@ -63,7 +63,7 @@
     "@ai-sdk/harness-claude-code": "1.0.206",
     "@types/node": "22.20.5",
     "ai": "7.1.0",
-    "tsup": "8.5.1",
+    "tsup": "9.0.0",
     "typescript": "5.9.3",
     "vitest": "4.1.12",
     "ws": "8.21.0",
